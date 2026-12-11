@@ -7,7 +7,7 @@ from unittest.mock import AsyncMock, MagicMock, patch
 from homeassistant.core import HomeAssistant
 from homeassistant.exceptions import HomeAssistantError
 import pytest
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.dashsnap.const import (
     ATTR_DELAY,
@@ -913,7 +913,7 @@ async def test_connection_error_rediscover_fails_raises(hass: HomeAssistant):
 async def test_unreachable_addon_stopped_message_and_notification(hass: HomeAssistant):
     """Recovery fails + Supervisor says addon stopped → stopped-specific error + persistent notification."""
     import aiohttp
-    from pytest_homeassistant_custom_component.common import (
+    from pytest_homeassistant.common import (
         async_get_persistent_notifications,
     )
 

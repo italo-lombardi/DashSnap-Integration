@@ -20,7 +20,9 @@ markers = [
 # Default run = mocked unit suite under the 100% coverage gate. The smoke test
 # drives the full stack against a real container and is deselected here; run it
 # with `pytest -m smoke --no-cov` and a running addon on DASHSNAP_SMOKE_URL.
-addopts = "-m 'not smoke' --cov=custom_components/dashsnap --cov-branch --cov-report=term-missing --cov-fail-under=100"
+# `-p no:respx`: let Home Assistant install its httpx alias before respx loads
+# (pytest-homeassistant requirement).
+addopts = "-p no:respx -m 'not smoke' --cov=custom_components/dashsnap --cov-branch --cov-report=term-missing --cov-fail-under=100"
 
 [tool.coverage.run]
 source = ["custom_components/dashsnap"]

@@ -6,4 +6,4 @@
 pytest-homeassistant==2026.12.2
 # Not pulled in by pytest-homeassistant; matches HA core's requirements_test.
 pytest-cov==7.1.0
-ruff>=0.17.6
+ruff>=0.17.8

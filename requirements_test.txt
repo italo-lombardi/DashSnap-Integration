@@ -3,7 +3,7 @@
 # homeassistant to its own version and transitively pins pytest,
 # pytest-asyncio, etc. Pinning those directly causes unsatisfiable dependabot
 # bumps. Keep it exact so the test HA version stays in sync.
-pytest-homeassistant==2026.12.2
+pytest-homeassistant==2026.12.4
 # Not pulled in by pytest-homeassistant; matches HA core's requirements_test.
 pytest-cov==7.1.0
 ruff>=0.17.6
